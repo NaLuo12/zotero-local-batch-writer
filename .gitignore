@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.bak
+*.log
+*.tmp
+.env*
+.venv/
+node_modules/
+tools.json
+parents.json
+sample-input/
+ZoteroLocalBatchWriter/
+*.zip

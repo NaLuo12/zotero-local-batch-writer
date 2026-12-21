@@ -1,0 +1,11 @@
+{
+  "name": "Zotero Local Batch Writer",
+  "version": "2.1.1",
+  "baseline": "2.1.0",
+  "id": "zotero-local-batch-writer@zotero-tools.invalid",
+  "xpi": "dist/zotero-local-batch-writer-2.1.1.xpi",
+  "sha256": "571add22f8c284dc69bc76002c5e889672d35858f5f955682ab088b3a597b537",
+  "updates": "manual",
+  "verification": "offline",
+  "live_install_tested": false
+}

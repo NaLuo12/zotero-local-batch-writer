@@ -1,0 +1,14 @@
+{
+  "manifest_version": 2,
+  "name": "Zotero Local Batch Writer",
+  "version": "2.1.1",
+  "description": "Idle-aware local queue for validated RSS, Web, Nature and Journal batches.",
+  "applications": {
+    "zotero": {
+      "id": "zotero-local-batch-writer@zotero-tools.invalid",
+      "update_url": "https://zotero-local-batch-writer.invalid/updates.json",
+      "strict_min_version": "10.0",
+      "strict_max_version": "10.*"
+    }
+  }
+}
